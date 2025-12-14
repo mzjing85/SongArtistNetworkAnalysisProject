@@ -1,2 +1,4 @@
 # SongArtistNetworkAnalysisProject
-This project was done with two fellow students for a Data Science Network Analysis class at WashU. 
+This project was completed with two fellow students for a Data Science Network Analysis class at WashU. The goal was to examine whether graph-based link prediction using network analysis better predicted collaboration between song artists than general non-graph-based methods. See the PDF file for the complete project report and the .ipynb files for all data processing, model testing, design, and implementation. The dataset is not included in the repository but can be accessed via the links provided in the PDF file.
+
+My direct contributions included designing the data processing and model testing for non-graph-based link prediction (including backtesting parameters) used to benchmark the graph-based link prediction algorithms developed by my teammates. I also implemented the final hybrid graph-based link prediction model, which combined structural link prediction with community-based detection.
